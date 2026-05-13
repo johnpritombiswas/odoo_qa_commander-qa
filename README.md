@@ -11,7 +11,7 @@ QA bug tracking and issue log for the QA Commander — Bug Tracker, Test Runs & 
 [QA Commander — Bug Tracker, Test Runs & Quality Audits](https://apps.odoo.com/apps/modules/19.0/qa_bug_tracker)
 
 ## 🏢 Main Site
-[Odoo Apps]([https://www.bevycommerce.com](https://apps.odoo.com/apps))
+[Odoo Apps](https://apps.odoo.com/apps)
 
 ---
 
